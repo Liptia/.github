@@ -43,6 +43,6 @@ Un assistant IA répond sur Telegram, propose vos contenus dans votre ordre et v
 
 <div align="center">
 
-**[liptia.com](https://liptia.com)** · [Tarifs](https://liptia.com/tarifs) · [Blog](https://liptia.com/blog) · [Contact](https://liptia.com/contact)
+**[liptia.com](https://liptia.com)** · [Tarifs](https://liptia.com/tarifs) · [Blog](https://liptia.com/blog) · [Contact](https://liptia.com/contact) · [YouTube](https://www.youtube.com/@Liptia_com) · [Instagram](https://www.instagram.com/liptia_com/)
 
 </div>
